@@ -1,0 +1,15 @@
+# Environment & secrets
+.env
+
+# Output directories
+content/
+chroma_db/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+.venv/
+venv/
